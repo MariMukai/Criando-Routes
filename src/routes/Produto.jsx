@@ -1,7 +1,9 @@
 
 const Produto = () => {
   return (
-    <div>Produto</div>
+    <section>
+        <h2>Página Produto</h2>
+    </section>
   )
 }
 
