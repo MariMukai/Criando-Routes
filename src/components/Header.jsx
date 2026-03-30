@@ -5,6 +5,10 @@ const Header = () => {
     <section className="nav">
         <Link to="/">Home</Link>
         <Link to="/produto">produto</Link>
+        <Link to="/Sobre">Sobre</Link>
+        <Link to="/Login">Login</Link>
+
+
     </section>
   )
 }
